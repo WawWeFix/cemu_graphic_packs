@@ -1,0 +1,6 @@
+[Definition]
+titleIds = 000500001010DA00,0005000E1010DA00
+name = 60 FPS
+path = "NBA 2K13/Mods/60 FPS"
+description = Makes gameplay run at 60FPS.
+version = 8

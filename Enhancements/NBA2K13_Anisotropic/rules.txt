@@ -1,0 +1,37 @@
+[Definition]
+titleIds = 000500001010DA00,0005000E1010DA00,0005000010112F00,0005000E10112F00
+name = Anisotropic Filtering
+path = "NBA 2K13/Enhancements/Anisotropic Filtering"
+description = Allows you to set the anisotropic filtering level to improve clarity for surfaces that are looked at an angle.
+version = 8
+
+[Default]
+$anisoLevel = 16
+
+[Preset]
+name = 16x (Recommended)
+default = 1
+$anisoLevel = 16
+
+[Preset]
+name = 8x
+$anisoLevel = 8
+
+[Preset]
+name = 4x
+$anisoLevel = 4
+
+[Preset]
+name = 2x
+$anisoLevel = 2
+
+[Preset]
+name = 1x (Off)
+$anisoLevel = 1
+
+# Apply to all compressed colour textures (BC1-BC5 and their sRGB variants).
+# This covers the game's world/court/jersey/crowd textures without touching
+# uncompressed UI textures or render targets.
+[TextureRedefine]
+formats = 0x31, 0x32, 0x33, 0x34, 0x35, 0x431, 0x432, 0x433, 0x434, 0x435
+overwriteAnisotropy = $anisoLevel

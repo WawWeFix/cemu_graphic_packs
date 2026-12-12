@@ -1,0 +1,9 @@
+[NBA2K13_60FPS]
+moduleMatches = 0xC58EFAB6
+
+# force swap interval 1 in gameplay (60FPS)
+0x020d5608 = li r3, 1
+
+# report interval 1 so the game's delta time matches 60FPS
+0x020d58a8 = li r3, 1
+0x020d58ac = blr
